@@ -1,0 +1,27 @@
+#python
+_pycache_/
+*.pyc
+.venv
+env/
+ve
+
+#VS code
+.vscode/
+.history/
+#Environment & Secrets
+*.env      
+*.env.local
+*.env.production
+
+#ML/Datascience
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.pickel
+*.pkl
+*.joblib
+logs/
+runs/
+data/
+datasets/
